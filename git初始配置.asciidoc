@@ -1,8 +1,14 @@
 在执行
-$ git add .   
+
+$ git add . 
+  
 $ git commit -m "commit"后执行
+
 $ git push -u origin master报错如下
 error: src refspec master does not match any.
 error: failed to push some refs to 'git@github.com:hahaha/ftpmanage.git'
+
 解决方式：
+
 执行$ git add add.php addok.php(具体文件名)后，再执行$ git push -u origin master
+每次push之前都要pull跟版本库一样才能提交
